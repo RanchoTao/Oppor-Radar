@@ -31,7 +31,7 @@ jobs:
       - name: Seed database from last committed copy (first run only)
         run: |
           if [ ! -f data/opportunities.sqlite3 ]; then
-            git fetch --depth=1 origin 29e88587f7727889103c45025f3bd4bd680a3c90
+            git fetch --depth=1 origin b58b65435a79b2fedb8292ad55bda58817799139
             git show FETCH_HEAD:data/opportunities.sqlite3 > data/opportunities.sqlite3
           fi
           ls -l data/opportunities.sqlite3
